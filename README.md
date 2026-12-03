@@ -5,14 +5,16 @@
 
 ### projects
 
-| | |
-|---|---|
-| [**domain-recon**](https://github.com/byx051/domain-recon) | passive osint recon for a domain: dns, whois, subdomains, tls, header grade |
-| [**exif-scrub**](https://github.com/byx051/exif-scrub) | finds and strips hidden gps, camera and timestamp metadata from photos |
-| [**discord-bot-starter**](https://github.com/byx051/discord-bot-starter) | discord.js v14 slash command bot with a file based command loader |
-| [**worker-shortener**](https://github.com/byx051/worker-shortener) | tiny url shortener and click counter on cloudflare workers and kv |
-| [**luau-utils**](https://github.com/byx051/luau-utils) | typed luau helpers for roblox: signal, trove, spring, tween |
-| [**css-playground**](https://github.com/byx051/css-playground) | plain css and js effects, [live demo](https://byx051.github.io/css-playground/) |
+| | | |
+|---|---|---|
+| [**domain-recon**](https://github.com/byx051/domain-recon) | passive osint recon for a domain: dns, whois, subdomains, tls, header grade | <a href="https://pypi.org/project/domain-recon/"><img src="https://img.shields.io/pypi/v/domain-recon?label=pypi&labelColor=000&color=222" /></a> |
+| [**mail-guard**](https://github.com/byx051/mail-guard) | audits a domain's email security (spf, dmarc, dkim, mta-sts, bimi) and traces email headers | <a href="https://pypi.org/project/mail-guard-cli/"><img src="https://img.shields.io/pypi/v/mail-guard-cli?label=pypi&labelColor=000&color=222" /></a> |
+| [**link-trace**](https://github.com/byx051/link-trace) | follows a link hop by hop through every redirect and flags phishing tricks | <a href="https://pypi.org/project/link-trace-cli/"><img src="https://img.shields.io/pypi/v/link-trace-cli?label=pypi&labelColor=000&color=222" /></a> |
+| [**exif-scrub**](https://github.com/byx051/exif-scrub) | finds and strips hidden gps, camera and timestamp metadata from photos | <a href="https://pypi.org/project/exif-scrub/"><img src="https://img.shields.io/pypi/v/exif-scrub?label=pypi&labelColor=000&color=222" /></a> |
+| [**discord-bot-starter**](https://github.com/byx051/discord-bot-starter) | discord.js v14 slash command bot with a file based command loader | |
+| [**worker-shortener**](https://github.com/byx051/worker-shortener) | tiny url shortener and click counter on cloudflare workers and kv | |
+| [**luau-utils**](https://github.com/byx051/luau-utils) | typed luau helpers for roblox: signal, trove, spring, tween | |
+| [**css-playground**](https://github.com/byx051/css-playground) | plain css and js effects, [live demo](https://byx051.github.io/css-playground/) | |
 
 ### stack
 
