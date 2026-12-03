@@ -29,6 +29,8 @@
 | [**discord-bot-starter**](https://github.com/byx051/discord-bot-starter) | discord.js v14 slash command bot with a file based command loader |
 | [**worker-shortener**](https://github.com/byx051/worker-shortener) | tiny url shortener and click counter on cloudflare workers and kv |
 | [**luau-utils**](https://github.com/byx051/luau-utils) | typed luau helpers for roblox: signal, trove, spring, tween |
+| [**domain-recon**](https://github.com/byx051/domain-recon) | passive osint recon for a domain: dns, whois, subdomains, tls, header grade |
+| [**exif-scrub**](https://github.com/byx051/exif-scrub) | finds and strips hidden gps, camera and timestamp metadata from photos |
 | [**css-playground**](https://github.com/byx051/css-playground) | plain css and js effects, [live demo](https://byx051.github.io/css-playground/) |
 
 ### contributions
