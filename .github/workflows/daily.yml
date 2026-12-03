@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir -p log
           d=$(date -u +%Y-%m-%d)
-          echo "- $d $(date -u +%H:%M) utc — still building" >> "log/$(date -u +%Y-%m).md"
+          echo "- $d $(date -u +%H:%M) utc - still building" >> "log/$(date -u +%Y-%m).md"
 
       - name: commit
         run: |
